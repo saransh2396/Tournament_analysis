@@ -22,6 +22,7 @@ env/
 *.pth
 *.h5
 *.onnx
+.player_positions_cache.csv
 
 mlruns/
 mlartifacts/
